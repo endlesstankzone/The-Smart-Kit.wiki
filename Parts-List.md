@@ -13,4 +13,32 @@ Your going to need roughly a quarter of a spool of filament to print out the ent
 # 300 RPM MicroGear DC motor
 I recommend purchasing four 300 RPM motors if your application requires more speed but less torque and [200 RPM](https://www.amazon.com/gp/product/B0719DKFYY/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1) motors if your application requires more control and torque but less speed. These micro gear motors are awesome, they all have metal gears, unified mounting patterns, and they are very easy to control. If you have the budget i would recommend picking up both 300 and 200 RPM motors. This allows you to hot-swap the motors when you require more speed or want more control. 
 
-# 10Amp Brushed ESC W/o Brake
+# 10Amp Brushed ESC W/O Brake
+You will need two ESC's to control all four motors. Any brushed ESC should work as long as it does not contain a brake. I suspect a more clever individual may be able to use a ESC with a brake but it significantly increases the difficulty of the code. 
+
+# Arduino
+
+
+# Raspberry Pi 3 Model B
+
+
+# M5 Nylon Lock Nut
+
+
+# M5x12mm Steel Button Head Screw
+
+
+# Logitech HD PRO Webcam
+
+
+# Lipo Battery Charger
+
+
+# 10 Pack T-Plug Deans Connector
+
+
+# Nylon M3-M2 Stand Offs
+
+
+# BaneBots 1 7/8 Wheels
+
