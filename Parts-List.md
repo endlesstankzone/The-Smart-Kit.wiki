@@ -17,7 +17,7 @@ I recommend purchasing four 300 RPM motors if your application requires more spe
 You will need two ESC's to control all four motors. Any brushed ESC should work as long as it does not contain a brake. I suspect a more clever individual may be able to use a ESC with a brake but it significantly increases the difficulty of the code. 
 
 # Arduino
-
+The Arduino is used to interface the Raspberry Pi with the robot. Any Arduino should work, but i recommend a Arduino UNO. All the mounting holes are designed for a Arduino UNO and the UNO provides plenty of IO to upgrade the robot.  
 
 # Raspberry Pi 3 Model B
 
