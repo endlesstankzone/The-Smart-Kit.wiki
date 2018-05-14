@@ -11,6 +11,6 @@ A 3S Lipo is what powers the entire robot. Really any capacity 3S lipo battery s
 Your going to need roughly a quarter of a spool of filament to print out the entire chassis. I prefer printing in ABS but PLA would work just fine. I recommend picking up a entire kilogram to allow for replacement prints if things break and the option to print accessory to add to the robot. 
 
 # 300 RPM MicroGear DC motor
-I recommend purchasing four 300 RPM motors if your application requires more speed but less torque and 200 RPM motors if your application requires more control and torque but less speed. These micro gear motors are awesome, they all have metal gears, unified mounting patterns, and they are very easy to control. If you have the budget i would recommend picking up both 300 and 200 RPM motors. This allows you to hot-swap the motors when you require more speed or want more control. 
+I recommend purchasing four 300 RPM motors if your application requires more speed but less torque and [200 RPM](https://www.amazon.com/gp/product/B0719DKFYY/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1) motors if your application requires more control and torque but less speed. These micro gear motors are awesome, they all have metal gears, unified mounting patterns, and they are very easy to control. If you have the budget i would recommend picking up both 300 and 200 RPM motors. This allows you to hot-swap the motors when you require more speed or want more control. 
 
 # 10Amp Brushed ESC W/o Brake
