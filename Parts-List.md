@@ -1,5 +1,13 @@
-#Parts List
+# Parts List
 
-In order to build The Smart Kit your going to need a few supplies. Head over to the [Parts List](https://github.com/endlesstankzone/The-Smart-Kit/blob/master/Parts_List/Parts_List.csv) in the REPO to start ordering the components. Everything can be ordered through amazon with prime shipping. 
+In order to build The Smart Kit your going to need a few supplies. Head over to the [Parts List](https://github.com/endlesstankzone/The-Smart-Kit/blob/master/Parts_List/Parts_List.csv) in the REPO to start ordering the components. Everything can be ordered through amazon with prime shipping, and many items can be substituted for others if you already have similar items laying around. Check the parts break down to see what parts are essential and what parts can be substituted with others. 
 
 Parts Laid out picture![My Unicorn](https://github.com/unicorn.png)
+
+# 2200mAh 3S liPo battery
+A 3S Lipo is what powers the entire robot. Really any capacity 3S lipo battery should work as long as it fits in the chassis. A 2200mAh battery will last roughly 1 hour of continuous use, but to save a little money you could drop down to a [1300mAh 3S pack](https://www.amazon.com/gp/product/B013I9RLVK/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1). 
+
+# 1Kg Spool of ABS filament
+Your going to need roughly a quarter of a spool of filament to print out the entire chassis. I prefer printing in ABS but PLA would work just fine. I recommend picking up a entire kilogram to allow for replacement prints if things break and the option to print accessory to add to the robot. 
+
+# 300 RPM MicroGear DC motor
