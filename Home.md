@@ -1,4 +1,4 @@
-Welcome to The-Smart-Kit Wiki!
+Welcome to The-Smart-Kit Wiki! (Work in progress!)
 
 [![Project Video](https://img.youtube.com/vi/z0Td6vqaWQ8/0.jpg)](https://www.youtube.com/watch?v=z0Td6vqaWQ8)
 
